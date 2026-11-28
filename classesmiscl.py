@@ -6,7 +6,7 @@ class Person:
         self.marks3 = marks[2]
 
     def marks(self):
-        return (self.marks1 + self.marks2 + self.marks3)/3
+        return (round(self.marks1 + self.marks2 + self.marks3)/3, 2)
 
 name = input()
 marks = []
