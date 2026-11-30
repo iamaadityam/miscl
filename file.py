@@ -1,5 +1,4 @@
 name = input()
 
-file = open("names.txt", "a")
-file.write(name + "\n")
-file.close()
+with open("names.txt", "a") as file:
+    file.write(name + "\n")
