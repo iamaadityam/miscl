@@ -4,7 +4,8 @@ with open("note.txt", "a") as file:
     file.write(name + "\n")
 
 with open("note.txt", "r") as file:
-    # print(file.read()) #reads all the lines at once, returns them as it is
+    # print(file.read()) 
+    # reads all the lines at once, returns them as it is
 
 # ---------OR---------
 
@@ -14,4 +15,11 @@ with open("note.txt", "r") as file:
     # use rstrip() to remove extra /n inserted by print statement
 
 # ---------OR---------
-    print(file.readlines()) #reads all the lines, returns them as a list
+
+    # print(file.readlines()) 
+    # reads all the lines, returns them as a list
+
+# ---------OR---------
+
+    allLines = file.readlines()
+    print(allLines[0].rstrip())
